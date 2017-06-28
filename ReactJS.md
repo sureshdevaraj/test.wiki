@@ -10,3 +10,5 @@ https://www.youtube.com/watch?v=ATUvAQZaTbM
 https://www.youtube.com/watch?v=KjmUKLPhV-M
 
 https://www.youtube.com/watch?v=tHbCkikFfDE
+
+react+typescript+webpack : https://www.youtube.com/watch?v=-oEa6UueHsk
