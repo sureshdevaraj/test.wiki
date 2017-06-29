@@ -12,3 +12,5 @@ https://www.youtube.com/watch?v=KjmUKLPhV-M
 https://www.youtube.com/watch?v=tHbCkikFfDE
 
 react+typescript+webpack : https://www.youtube.com/watch?v=-oEa6UueHsk
+https://www.smashingmagazine.com/2016/03/server-side-rendering-react-node-express/
+
